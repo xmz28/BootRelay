@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="530" viewBox="0 0 1040 530">
+<rect width="1040" height="530" rx="18" fill="#f5f8fc"/>
+<g font-family="Arial,sans-serif" font-size="18" fill="#122d49">
+<text x="40" y="50" font-size="29" font-weight="bold">BootRelay   /   Active-low BOOT</text>
+<text x="40" y="84">Low-voltage DC only   ·   3.3 V logic   ·   Relay shown with coil off (power on)</text>
+<g fill="white" stroke="#b9cbdb" stroke-width="2">
+<rect x="40" y="207" width="250" height="238" rx="14"/>
+<rect x="392" y="123" width="255" height="197" rx="14"/>
+<rect x="754" y="207" width="246" height="238" rx="14"/>
+</g>
+<g font-size="21" font-weight="bold">
+<text x="59" y="242">ESP32 / S3</text><text x="414" y="156">Relay module</text><text x="775" y="242">Target board</text>
+</g>
+<g fill="none" stroke-width="4" stroke-linejoin="round">
+<path d="M290 284H392 M290 354H754" stroke="#007a78"/>
+<path d="M290 415H754 M520 415V320" stroke="#52667a"/>
+<path d="M308 187H392 M462 187H500L559 187H586 M632 187H647H696V284H754" stroke="#c74624"/>
+<path d="M559 235H603" stroke="#98a9b8"/>
+<path d="M364 235H392" stroke="#925bba"/>
+</g>
+<g fill="#c74624"><circle cx="500" cy="187" r="6"/><circle cx="559" cy="187" r="6"/></g>
+<circle cx="520" cy="415" r="6" fill="#52667a"/>
+<text x="144" y="193" fill="#c74624">Target supply +</text>
+<text x="403" y="193">COM</text><text x="597" y="193">NC</text><text x="607" y="241">NO</text>
+<text x="406" y="241">VCC</text><text x="302" y="241" font-size="16" fill="#77439a">Coil +</text>
+<text x="201" y="290">GPIO14</text><text x="406" y="290">IN</text><text x="498" y="307">GND</text>
+<text x="201" y="360">GPIO13</text><text x="775" y="290">VIN</text><text x="775" y="360">BOOT</text>
+<text x="211" y="421">GND</text><text x="775" y="421">GND</text>
+<text x="40" y="491">Tie both DC supply negatives to GND. Leave NO open. Keep the controller powered independently.</text>
+</g></svg>
